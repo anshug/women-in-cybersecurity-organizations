@@ -18,7 +18,7 @@ Updated {{UPDATED}}.
 
 - **Hybrid** means in person and online. **Local** means in person.
 - **Not published** means the organization's public pages did not state it when checked.
-- Leaders link to LinkedIn where the organization links to the profile itself, with one exception: CyberSafe Foundation, whose website was down when checked. A few organizations without a working website link to their LinkedIn or Facebook page.
+- Leaders come from each organization's own pages where it names them, and from recent press where it does not. They link to LinkedIn where the organization links to the profile itself, with one exception: CyberSafe Foundation, whose website was down when checked. A few organizations without a working website link to their LinkedIn or Facebook page.
 
 {{LIST}}
 
