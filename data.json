@@ -1,0 +1,1937 @@
+{
+ "orgs": [
+  {
+   "region": "Global Networks",
+   "name": "Women of Security (WoSEC)",
+   "website": "https://www.womenofsecurity.com/",
+   "country": "Global",
+   "hq": "",
+   "chapters": "Local, in-person city chapters",
+   "focus": "Networking, mentorship",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Free",
+   "leaders": [],
+   "source": "https://www.womenofsecurity.com/"
+  },
+  {
+   "region": "Global Networks",
+   "name": "Leading Cyber Ladies",
+   "website": "https://www.leadingcyberladies.com/",
+   "country": "Global: Israel, Canada, UK, Japan",
+   "hq": "",
+   "chapters": "Hybrid",
+   "focus": "Networking, public speaking, CTFs",
+   "audience": "Mid-level, executives",
+   "membership": "Free",
+   "leaders": [
+    [
+     "Keren Elazari",
+     "Global Organizer",
+     ""
+    ],
+    [
+     "Reut Menashe",
+     "Global Organizer",
+     ""
+    ],
+    [
+     "Hila Meller",
+     "Co-Founder",
+     "https://www.linkedin.com/in/hilameller"
+    ]
+   ],
+   "source": "https://www.leadingcyberladies.com/aboutus"
+  },
+  {
+   "region": "Global Networks",
+   "name": "Breaking Barriers Women in Cybersecurity (BBWIC)",
+   "website": "https://www.bbwic.com/",
+   "country": "Global",
+   "hq": "",
+   "chapters": "Not published",
+   "focus": "Leadership, upskilling, mentorship",
+   "audience": "Students, mid-level",
+   "membership": "Register online, no fee listed",
+   "leaders": [
+    [
+     "Aastha Sahni",
+     "Founder and Board Chair",
+     "https://www.linkedin.com/in/aastha-sahni/"
+    ],
+    [
+     "Shrutirupa Banerjiee",
+     "India Partner Team Lead",
+     "https://www.linkedin.com/in/shrutirupa-banerjiee/"
+    ]
+   ],
+   "source": "https://www.bbwic.com/core-team"
+  },
+  {
+   "region": "North America",
+   "name": "Women in CyberSecurity (WiCyS)",
+   "website": "https://www.wicys.org/",
+   "country": "USA, with affiliates worldwide",
+   "hq": "Cookeville, TN",
+   "chapters": "Hybrid: local affiliates and student chapters",
+   "focus": "Upskilling, mentorship, conference, jobs",
+   "audience": "Students, career-changers, mid-level, executives",
+   "membership": "Paid: from $20/year students, $95/year professionals (2024 rates)",
+   "leaders": [
+    [
+     "Dr. Dawn M. Beyer",
+     "Board Chair",
+     ""
+    ],
+    [
+     "Prajakta Jagdale",
+     "Board Vice Chair",
+     ""
+    ],
+    [
+     "Lynn Dohm",
+     "Executive Director",
+     ""
+    ]
+   ],
+   "source": "https://www.wicys.org/about/our-team/"
+  },
+  {
+   "region": "North America",
+   "name": "BlackGirlsHack (BGH Foundation)",
+   "website": "https://www.blackgirlshack.org/",
+   "country": "USA",
+   "hq": "Fredericksburg, VA",
+   "chapters": "Hybrid events",
+   "focus": "Upskilling, certification support, mentorship",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Free tier, or $49/year full membership",
+   "leaders": [
+    [
+     "Rebekah Skeete",
+     "CEO and Executive Director",
+     ""
+    ],
+    [
+     "Tennisha Martin",
+     "Founder and Board Chair",
+     ""
+    ]
+   ],
+   "source": "https://www.blackgirlshack.org/Leadership"
+  },
+  {
+   "region": "North America",
+   "name": "Women's Society of Cyberjutsu (WSC)",
+   "website": "https://womenscyberjutsu.org/",
+   "country": "USA",
+   "hq": "Arlington, VA",
+   "chapters": "Local: 10 US chapters",
+   "focus": "Hands-on training, mentorship, girls academy",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Paid, billed annually",
+   "leaders": [
+    [
+     "Mari Galloway",
+     "CEO and Interim President",
+     "https://www.linkedin.com/in/themarigalloway"
+    ],
+    [
+     "Roxey Davis",
+     "COO",
+     "https://www.linkedin.com/in/roxeytdavis/"
+    ],
+    [
+     "Lisa Jiggetts",
+     "Founder",
+     ""
+    ]
+   ],
+   "source": "https://womenscyberjutsu.org/page/Leadership/"
+  },
+  {
+   "region": "North America",
+   "name": "Cyversity",
+   "website": "https://www.cyversity.org/",
+   "country": "USA",
+   "hq": "Wakefield, MA",
+   "chapters": "Local: 8 US chapters",
+   "focus": "Upskilling, scholarships, mentorship",
+   "audience": "Students, career-changers, veterans, mid-level",
+   "membership": "Paid: $20/year students and veterans, $100/year professionals",
+   "leaders": [
+    [
+     "Tia Hopkins",
+     "Board Chair",
+     "https://www.linkedin.com/in/yatiahopkins/"
+    ],
+    [
+     "Rolanda Small",
+     "Executive Director",
+     "https://www.linkedin.com/in/rsmall/"
+    ]
+   ],
+   "source": "https://www.cyversity.org/our-team"
+  },
+  {
+   "region": "North America",
+   "name": "Women in Security and Privacy (WISP)",
+   "website": "https://www.wisporg.com/",
+   "country": "USA, with local groups abroad",
+   "hq": "Not published",
+   "chapters": "Hybrid: local groups and online events",
+   "focus": "Networking, mentorship, conference scholarships",
+   "audience": "Career-changers, mid-level, executives",
+   "membership": "Free, scholarships by application",
+   "leaders": [
+    [
+     "Alyssa Coley",
+     "Chair",
+     "https://www.linkedin.com/in/alyssa-coley"
+    ],
+    [
+     "Irene Mo",
+     "Vice Chair",
+     "https://www.linkedin.com/in/irenemo/"
+    ],
+    [
+     "Kenesa Ahmad",
+     "Founder and Board Member",
+     "https://www.linkedin.com/in/kenesa/"
+    ]
+   ],
+   "source": "https://www.wisporg.com/our-team"
+  },
+  {
+   "region": "North America",
+   "name": "Executive Women's Forum (EWF)",
+   "website": "https://www.ewfglobal.com/",
+   "country": "USA",
+   "hq": "Not published",
+   "chapters": "Hybrid events",
+   "focus": "Executive leadership, mentorship, conference",
+   "audience": "Mid-level, executives",
+   "membership": "Paid membership",
+   "leaders": [
+    [
+     "Joyce Brocaglia",
+     "Founder and Executive Consultant",
+     ""
+    ],
+    [
+     "Linda Dolceamore",
+     "Chief Leadership Development Officer",
+     ""
+    ],
+    [
+     "Tasha Patterson",
+     "SVP, Operations",
+     ""
+    ]
+   ],
+   "source": "https://www.ewfglobal.com/who-we-are/our-leadership/"
+  },
+  {
+   "region": "North America",
+   "name": "The Forte Group",
+   "website": "https://forte-group.org/",
+   "country": "USA",
+   "hq": "Not published",
+   "chapters": "None listed",
+   "focus": "Executive leadership, board governance, advocacy",
+   "audience": "Executives (CISOs and CPOs)",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Chenxi Wang",
+     "Board Director",
+     ""
+    ],
+    [
+     "Didi Dayton",
+     "Board Director",
+     "https://www.linkedin.com/in/didi-dayton-8204501/"
+    ],
+    [
+     "Zenobia Godschalk",
+     "Board Director",
+     "https://www.linkedin.com/in/zenobiaaustingodschalk/"
+    ]
+   ],
+   "source": "https://forte-group.org/forte-board-of-directors"
+  },
+  {
+   "region": "North America",
+   "name": "Latinas in Cyber (LAIC)",
+   "website": "https://latinasincyber.com/",
+   "country": "USA",
+   "hq": "New York, NY",
+   "chapters": "Hybrid: local meetups and virtual events",
+   "focus": "Mentorship, upskilling, networking",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Free",
+   "leaders": [
+    [
+     "Krista Kaszycki",
+     "CEO",
+     ""
+    ],
+    [
+     "Angela Bergsma",
+     "Co-Founder and Board Chair",
+     ""
+    ],
+    [
+     "Samantha Bolet",
+     "Co-Founder and Board Chair",
+     ""
+    ]
+   ],
+   "source": "https://latinasincyber.com/about"
+  },
+  {
+   "region": "North America",
+   "name": "The Diana Initiative",
+   "website": "https://www.dianainitiative.org/",
+   "country": "USA",
+   "hq": "Las Vegas, NV",
+   "chapters": "No chapters: Las Vegas conference",
+   "focus": "Conference, CTF, career village",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "No membership, event tickets",
+   "leaders": [],
+   "source": "https://www.dianainitiative.org/about"
+  },
+  {
+   "region": "North America",
+   "name": "CybHER",
+   "website": "https://www.cybher.org/",
+   "country": "USA",
+   "hq": "Madison, SD",
+   "chapters": "Local camps and outreach",
+   "focus": "K-12 outreach, camps",
+   "audience": "Students, K-12 to college",
+   "membership": "No membership, open to all students",
+   "leaders": [
+    [
+     "Dr. Ashley Podhradsky",
+     "Co-Founder",
+     "https://www.linkedin.com/in/ashley-podhradsky-64312032/"
+    ],
+    [
+     "Dr. Pam Rowland",
+     "Co-Founder",
+     "https://www.linkedin.com/in/rowlandp/"
+    ]
+   ],
+   "source": "https://www.cybher.org/mission-founders/"
+  },
+  {
+   "region": "North America",
+   "name": "Women in Security - Kansas City (WiSKC)",
+   "website": "https://www.wiskc.org/",
+   "country": "USA",
+   "hq": "Kansas City, MO",
+   "chapters": "Local",
+   "focus": "Networking, peer mentoring, workshops",
+   "audience": "Students, mid-level, executives",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Shailynn Hacker",
+     "President",
+     ""
+    ],
+    [
+     "Mary Cloe",
+     "Vice President",
+     ""
+    ],
+    [
+     "Patti Moore",
+     "Treasurer",
+     ""
+    ]
+   ],
+   "source": "https://www.wiskc.org/meet-the-team-2026"
+  },
+  {
+   "region": "North America",
+   "name": "Women CyberSecurity Society (WCS2)",
+   "website": "https://womencybersecuritysociety.org/",
+   "country": "Canada",
+   "hq": "Vancouver, BC",
+   "chapters": "Virtual training, local chapters",
+   "focus": "Upskilling, mentorship, scholarships",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Paid: from $89 students, $129 professionals",
+   "leaders": [
+    [
+     "Lisa Kearney",
+     "Founder and CEO",
+     ""
+    ]
+   ],
+   "source": "https://womencybersecuritysociety.org/our-founder"
+  },
+  {
+   "region": "North America",
+   "name": "Black Girls in Cyber (BGiC Foundation)",
+   "website": "https://bgicfoundation.org/",
+   "country": "USA",
+   "hq": "Marietta, GA",
+   "chapters": "Hybrid: webinars and annual conference",
+   "focus": "Fellowship, mentorship, scholarships",
+   "audience": "Students, career-changers (women of color)",
+   "membership": "Paid: $50/year, free for students",
+   "leaders": [
+    [
+     "Talya C. Parker",
+     "Founder and Executive Director",
+     ""
+    ]
+   ],
+   "source": "https://bgicfoundation.org/"
+  },
+  {
+   "region": "North America",
+   "name": "Women's Security Alliance (WomSA)",
+   "website": "https://www.womsa.org/about-us",
+   "country": "USA",
+   "hq": "Not published",
+   "chapters": "Not published",
+   "focus": "Mentorship, training, networking",
+   "audience": "Career-changers, returners, mid-level",
+   "membership": "Mentee and mentor sign-up, no fee listed",
+   "leaders": [
+    [
+     "Ranu Parmar",
+     "Founder and President",
+     ""
+    ],
+    [
+     "Rebecca Harvey",
+     "Founder and Vice President",
+     ""
+    ]
+   ],
+   "source": "https://www.womsa.org/about-us"
+  },
+  {
+   "region": "North America",
+   "name": "Secure Diversity",
+   "website": "https://securediversity.org/",
+   "country": "USA",
+   "hq": "Not published",
+   "chapters": "No chapters: conference and academy",
+   "focus": "Leadership academy with SANS, Day of Shecurity conference",
+   "audience": "Career-changers, mid-level",
+   "membership": "Academy by application, conference registration",
+   "leaders": [],
+   "source": "https://securediversity.org/about-us/"
+  },
+  {
+   "region": "North America",
+   "name": "Girls Who Hack",
+   "website": "https://girlswhohack.com/",
+   "country": "USA",
+   "hq": "Not published",
+   "chapters": "Hybrid: online and in-person classes",
+   "focus": "K-12 outreach, ethical hacking classes",
+   "audience": "Students (girls)",
+   "membership": "Free classes",
+   "leaders": [],
+   "source": "https://girlswhohack.com/"
+  },
+  {
+   "region": "North America",
+   "name": "Ctrl+Alt+Elite",
+   "website": "https://www.ctrlaltelite.org/about",
+   "country": "USA",
+   "hq": "Wilmington, DE",
+   "chapters": "Not published",
+   "focus": "Career entry resources, community",
+   "audience": "Career-changers, students (Black women)",
+   "membership": "Free resources",
+   "leaders": [
+    [
+     "Arielle",
+     "Founder",
+     ""
+    ]
+   ],
+   "source": "https://www.ctrlaltelite.org/about"
+  },
+  {
+   "region": "North America",
+   "name": "Women in InfoSec Caribbean (WISC)",
+   "website": "https://wisc.g5cybersecurity.com/index.html",
+   "country": "Caribbean",
+   "hq": "Not published",
+   "chapters": "Virtual community",
+   "focus": "Networking, career guidance",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Free",
+   "leaders": [],
+   "source": "https://wisc.g5cybersecurity.com/index.html"
+  },
+  {
+   "region": "Latin America",
+   "name": "WOMCY, LATAM Women in Cybersecurity",
+   "website": "https://womcy.org/about-us/",
+   "country": "Brazil, Mexico, Colombia, Chile and others",
+   "hq": "Not published",
+   "chapters": "Local country teams",
+   "focus": "K-12 and university outreach, upskilling",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Annual donation, from US$1 for students",
+   "leaders": [
+    [
+     "Leticia Gammill",
+     "President and Founder",
+     "https://www.linkedin.com/in/letigammill/"
+    ],
+    [
+     "Lizbeth Plaza",
+     "Vice President",
+     "https://www.linkedin.com/in/lizbethplaza/"
+    ],
+    [
+     "Ana Cerqueira",
+     "Leader, Brazil",
+     "https://www.linkedin.com/in/ana-cerqueira-b108b713/"
+    ],
+    [
+     "Aimed Pimentel",
+     "Leader, Hispanic LATAM",
+     "https://www.linkedin.com/in/aimed-pimentel-9662b9191/"
+    ]
+   ],
+   "source": "https://womcy.org/about-us/"
+  },
+  {
+   "region": "Latin America",
+   "name": "Hacker Women Council",
+   "website": "https://hackerwomen.org/",
+   "country": "Mexico, Costa Rica, Peru, Ecuador, Argentina, Spain",
+   "hq": "Not published",
+   "chapters": "Local: chapters in 6 countries",
+   "focus": "Ethical hacking training, leadership, mentorship",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Free, certification scholarships",
+   "leaders": [],
+   "source": "https://hackerwomen.org/"
+  },
+  {
+   "region": "Latin America",
+   "name": "CySecbyWomen, LATAM CyberSecurity by Women",
+   "website": "https://www.linkedin.com/company/cysecbywomen",
+   "country": "Peru, Latin America",
+   "hq": "Lima",
+   "chapters": "Not published",
+   "focus": "Community, technical knowledge sharing",
+   "audience": "Students, mid-level",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Alisson Lara",
+     "Founder",
+     ""
+    ]
+   ],
+   "source": "https://www.linkedin.com/company/cysecbywomen"
+  },
+  {
+   "region": "Latin America",
+   "name": "Cybersecurity Girls BR (CSG)",
+   "website": "https://cybersecuritygirlsbr.com/sobre/",
+   "country": "Brazil",
+   "hq": "Not published",
+   "chapters": "Not published",
+   "focus": "Mentorship, upskilling, events",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Mentorship by application",
+   "leaders": [],
+   "source": "https://cybersecuritygirlsbr.com/sobre/"
+  },
+  {
+   "region": "Latin America",
+   "name": "HackAda",
+   "website": "https://www.linkedin.com/company/hackada",
+   "country": "Chile",
+   "hq": "Santiago",
+   "chapters": "Not published",
+   "focus": "Networking, peer support",
+   "audience": "Career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/hackada"
+  },
+  {
+   "region": "Latin America",
+   "name": "REDIAC, Red de Mujeres en Datos, IA y Ciberseguridad",
+   "website": "https://rediac.cl/",
+   "country": "Chile",
+   "hq": "Not published",
+   "chapters": "Hybrid: workshops, webinars, annual event",
+   "focus": "Leadership, mentorship, networking",
+   "audience": "Mid-level, executives",
+   "membership": "Paid: 2 UF/year",
+   "leaders": [],
+   "source": "https://rediac.cl/membresia/socias/"
+  },
+  {
+   "region": "Latin America",
+   "name": "Bug Bounty Girls Club",
+   "website": "https://www.linkedin.com/company/bugbountygirlsclub",
+   "country": "Argentina",
+   "hq": "Buenos Aires",
+   "chapters": "Not published",
+   "focus": "Bug bounty and ethical hacking practice",
+   "audience": "Students, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/bugbountygirlsclub"
+  },
+  {
+   "region": "Europe",
+   "name": "Women4Cyber Foundation",
+   "website": "https://women4cyber.eu/",
+   "country": "Belgium, Europe-wide",
+   "hq": "Brussels",
+   "chapters": "Hybrid: 35 national chapters, virtual mentoring",
+   "focus": "Mentorship, upskilling, policy",
+   "audience": "Students, career-changers, mid-level, executives",
+   "membership": "No central membership, join a national chapter",
+   "leaders": [
+    [
+     "Anett Mádi-Nátor",
+     "President",
+     "https://www.linkedin.com/in/anett-m%C3%A1di-n%C3%A1tor-5765094/"
+    ],
+    [
+     "Luigi Rebuffi",
+     "Founder and Secretary General",
+     "https://www.linkedin.com/in/luigi-rebuffi-90a439b0/"
+    ],
+    [
+     "Elena Santiago Cid",
+     "Vice President",
+     "https://www.linkedin.com/in/elena-santiago-cid-69282713/"
+    ],
+    [
+     "Karin Kivimäe",
+     "Vice President and Treasurer",
+     "https://www.linkedin.com/in/karin-kivim%C3%A4e-2467485/"
+    ]
+   ],
+   "source": "https://women4cyber.eu/about-us/"
+  },
+  {
+   "region": "Europe",
+   "name": "Women4Cyber Luxembourg",
+   "website": "https://www.womencyberforce.lu/",
+   "country": "Luxembourg",
+   "hq": "Luxembourg",
+   "chapters": "Local",
+   "focus": "Networking, mentorship, girls outreach",
+   "audience": "Students, mid-level",
+   "membership": "Paid: €20/year students, €100/year professionals",
+   "leaders": [
+    [
+     "Patrícia Souza",
+     "President",
+     "https://www.linkedin.com/in/patriciasouza11/"
+    ],
+    [
+     "Chloé Camus",
+     "Vice President",
+     "https://www.linkedin.com/in/chlo%C3%A9-camus/"
+    ],
+    [
+     "Dr. Muriel Frank",
+     "Vice President",
+     "https://www.linkedin.com/in/muriel-frank/"
+    ],
+    [
+     "Megan Olveren",
+     "Secretary General",
+     "https://www.linkedin.com/in/megan-e-olveren/"
+    ]
+   ],
+   "source": "https://www.womencyberforce.lu/about-us/"
+  },
+  {
+   "region": "Europe",
+   "name": "Women4Cyber Spain",
+   "website": "https://www.women4cyberspain.es/",
+   "country": "Spain",
+   "hq": "Madrid",
+   "chapters": "Local",
+   "focus": "Networking, visibility for women in cyber",
+   "audience": "Mid-level, executives",
+   "membership": "Membership, terms on its site",
+   "leaders": [
+    [
+     "Eduvigis Ortiz",
+     "President",
+     "https://www.linkedin.com/in/eduvigisortizmoronta"
+    ]
+   ],
+   "source": "https://www.women4cyberspain.es/nosotras"
+  },
+  {
+   "region": "Europe",
+   "name": "CEFCYS (Cercle des Femmes de la CyberSécurité)",
+   "website": "https://cefcys.fr/",
+   "country": "France",
+   "hq": "Fresnes, near Paris",
+   "chapters": "Local",
+   "focus": "Mentorship, master classes, awards",
+   "audience": "Students, career-changers, mid-level, executives",
+   "membership": "Paid: €50/year",
+   "leaders": [
+    [
+     "Nacira Salvan",
+     "President and Founder",
+     ""
+    ],
+    [
+     "Gabriela Belaid",
+     "Vice President, Institutional Relations",
+     ""
+    ],
+    [
+     "Manon Dubien",
+     "Vice President, Operations",
+     ""
+    ]
+   ],
+   "source": "https://cefcys.fr/organisation-du-cefcys/"
+  },
+  {
+   "region": "Europe",
+   "name": "Seidea",
+   "website": "https://seidea.org/",
+   "country": "United Kingdom",
+   "hq": "Not published",
+   "chapters": "Hybrid: virtual and hybrid bootcamps",
+   "focus": "Technical bootcamps, career guidance",
+   "audience": "Career-changers, students (Black, Asian and minority ethnic women)",
+   "membership": "Free account, bootcamps by application",
+   "leaders": [],
+   "source": "https://seidea.org/About"
+  },
+  {
+   "region": "Europe",
+   "name": "Women in Cyber Unlimited",
+   "website": "https://womenincyber.wales/",
+   "country": "United Kingdom",
+   "hq": "Wales",
+   "chapters": "Hybrid: in-person events with dial-in",
+   "focus": "Networking, girls outreach, conference",
+   "audience": "Students, mid-level",
+   "membership": "Free",
+   "leaders": [
+    [
+     "Clare Johnson",
+     "Founder",
+     "https://www.linkedin.com/in/clare-johnson"
+    ]
+   ],
+   "source": "https://womenincyber.wales/"
+  },
+  {
+   "region": "Europe",
+   "name": "SHe CISO Exec.",
+   "website": "https://www.shecisoexec.org/",
+   "country": "United Kingdom and Sri Lanka",
+   "hq": "Not published",
+   "chapters": "Local: London and Colombo chapters",
+   "focus": "Executive leadership, GRC bootcamps, mentorship",
+   "audience": "Career-changers, mid-level, executives",
+   "membership": "Membership, terms on its site",
+   "leaders": [
+    [
+     "Chani Simms",
+     "Founder",
+     "https://www.linkedin.com/in/chani-simms/"
+    ]
+   ],
+   "source": "https://www.shecisoexec.org/"
+  },
+  {
+   "region": "Europe",
+   "name": "Women on Cyber",
+   "website": "https://women-on-cyber.com/",
+   "country": "Poland, Belgium, Spain, Tunisia",
+   "hq": "Kraków",
+   "chapters": "Hybrid: city hubs and online events",
+   "focus": "Networking, webinars, jobs",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Open community, free webinars",
+   "leaders": [
+    [
+     "Dr. Magda Chelly",
+     "Founder and Global Director",
+     ""
+    ]
+   ],
+   "source": "https://women-on-cyber.com/about"
+  },
+  {
+   "region": "Europe",
+   "name": "Ladies Hacking Society (LHS)",
+   "website": "https://ladieshackingsociety.com/",
+   "country": "United Kingdom",
+   "hq": "Not published",
+   "chapters": "Local: London, Cheltenham, North East, Dundee",
+   "focus": "Offensive and defensive skills, mentorship",
+   "audience": "Career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://ladieshackingsociety.com/about-us"
+  },
+  {
+   "region": "Europe",
+   "name": "CyberSisters",
+   "website": "https://www.cybersisters.org/",
+   "country": "United Kingdom",
+   "hq": "London",
+   "chapters": "Not published",
+   "focus": "Career entry, mentorship, leadership programs",
+   "audience": "Career-changers, mid-level, executives",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.cybersisters.org/"
+  },
+  {
+   "region": "Europe",
+   "name": "WICCA, Women in Cybersecurity Community Association",
+   "website": "https://www.womenofwicca.nl/about",
+   "country": "Netherlands",
+   "hq": "Amsterdam",
+   "chapters": "Local",
+   "focus": "Hands-on hacking, forensics and GRC meetups, WICCON conference",
+   "audience": "Career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.womenofwicca.nl/about"
+  },
+  {
+   "region": "Europe",
+   "name": "CyberLadies",
+   "website": "https://www.cyberladies.cz/en/about-us/",
+   "country": "Czechia",
+   "hq": "Not published",
+   "chapters": "Hybrid: events and Discord",
+   "focus": "Mentorship, education, networking",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Open community, formal membership by application",
+   "leaders": [
+    [
+     "Zuzana Pechová",
+     "Co-Founder",
+     ""
+    ]
+   ],
+   "source": "https://www.cyberladies.cz/en/foundresses/"
+  },
+  {
+   "region": "Africa",
+   "name": "CyberSafe Foundation (CyberGirls Fellowship)",
+   "website": "https://www.linkedin.com/company/cybersafefoundation/",
+   "country": "Nigeria, Africa-wide",
+   "hq": "Lagos",
+   "chapters": "Not published",
+   "focus": "Year-long technical training, mentorship, job placement",
+   "audience": "Career-changers and students, women aged 18 to 28",
+   "membership": "Free, application-based fellowship",
+   "leaders": [
+    [
+     "Confidence Staveley",
+     "Founder and Executive Director",
+     "https://www.linkedin.com/in/confidencestaveley/"
+    ]
+   ],
+   "source": "https://industrialcyber.co/news/cybersafe-and-sans-award-ai-security-fellowships-to-women-cybersecurity-professionals-across-africa/"
+  },
+  {
+   "region": "Africa",
+   "name": "SheSec Africa",
+   "website": "https://shesec.africa/",
+   "country": "Nigeria, Africa-wide",
+   "hq": "Lafia, Nasarawa State",
+   "chapters": "Not published",
+   "focus": "Digital forensics, GRC and security training",
+   "audience": "Students, career-changers",
+   "membership": "Free, application-based scholarship",
+   "leaders": [],
+   "source": "https://shesec.africa/"
+  },
+  {
+   "region": "Africa",
+   "name": "She Secures",
+   "website": "https://shesecures.org/",
+   "country": "Africa-wide",
+   "hq": "Not published",
+   "chapters": "Hybrid: online and offline",
+   "focus": "Networking, mentorship, hackathons",
+   "audience": "Students, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://shesecures.org/about-us/"
+  },
+  {
+   "region": "Africa",
+   "name": "SheHacks KE",
+   "website": "https://www.linkedin.com/company/shehacks-ke",
+   "country": "Kenya",
+   "hq": "Nairobi",
+   "chapters": "Local, with campus outreach",
+   "focus": "Technical bootcamps, HackFest conference",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Laura Tich",
+     "Co-Founder",
+     ""
+    ],
+    [
+     "Evelyn Kilel",
+     "Co-Founder",
+     ""
+    ]
+   ],
+   "source": "https://www.linkedin.com/company/shehacks-ke"
+  },
+  {
+   "region": "Africa",
+   "name": "WiCyS Uganda",
+   "website": "https://wicysuganda.com/",
+   "country": "Uganda",
+   "hq": "Kampala",
+   "chapters": "Local",
+   "focus": "Mentorship, upskilling, university outreach",
+   "audience": "Students, mid-level",
+   "membership": "Free",
+   "leaders": [
+    [
+     "Diana Agaba Tukundane",
+     "President",
+     "https://www.linkedin.com/in/diana-agaba-tukundane"
+    ],
+    [
+     "Pauline Kire",
+     "Vice President",
+     "https://www.linkedin.com/in/pauline-kire-734317149"
+    ],
+    [
+     "Elizabeth Busingye",
+     "Secretary",
+     "https://www.linkedin.com/in/elizabeth-busingye-9b454249/"
+    ],
+    [
+     "Emily May Mara",
+     "Treasurer",
+     "https://www.linkedin.com/in/emily-may-mara-09147147"
+    ]
+   ],
+   "source": "https://wicysuganda.com/about"
+  },
+  {
+   "region": "Africa",
+   "name": "WiCyS West Africa",
+   "website": "https://www.facebook.com/WiCySWA",
+   "country": "Ghana, West Africa-wide",
+   "hq": "Ghana",
+   "chapters": "Local",
+   "focus": "Workshops, digital inclusion",
+   "audience": "Students, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.facebook.com/WiCySWA"
+  },
+  {
+   "region": "Africa",
+   "name": "Africa Women in Security (AWiS)",
+   "website": "https://awis.live/about",
+   "country": "Nigeria, Kenya, Ghana, South Africa, UK",
+   "hq": "Founded in Lagos",
+   "chapters": "Not published",
+   "focus": "Technical bootcamps, mentorship, hackathons",
+   "audience": "Career-changers, students",
+   "membership": "Free, bootcamps by application",
+   "leaders": [
+    [
+     "Louis Adebajo",
+     "Founder",
+     ""
+    ],
+    [
+     "Kemi Akerele",
+     "Programmes Lead, Africa",
+     ""
+    ]
+   ],
+   "source": "https://awis.live/about"
+  },
+  {
+   "region": "Africa",
+   "name": "Women For Cyber Africa",
+   "website": "https://www.linkedin.com/company/women-for-cyber-africa",
+   "country": "Morocco, Africa-wide",
+   "hq": "Casablanca",
+   "chapters": "Not published",
+   "focus": "Advocacy, leadership, youth awareness",
+   "audience": "Students, mid-level, executives",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/women-for-cyber-africa"
+  },
+  {
+   "region": "Africa",
+   "name": "African Women in Digital and Cybersecurity (AWDC)",
+   "website": "https://www.linkedin.com/company/african-women-in-digital-cybersecurity-awdc",
+   "country": "France and French-speaking Africa",
+   "hq": "Paris",
+   "chapters": "Not published",
+   "focus": "Career promotion, training partnerships, job matching",
+   "audience": "Career-changers, students",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/african-women-in-digital-cybersecurity-awdc"
+  },
+  {
+   "region": "Africa",
+   "name": "Obaa Cyber Corps",
+   "website": "https://obaacybercorps.org/about",
+   "country": "Ghana, Africa-wide",
+   "hq": "Ghana",
+   "chapters": "Hybrid: mostly online training, local outreach",
+   "focus": "Training women as cyber safety educators",
+   "audience": "Community educators, students",
+   "membership": "Free",
+   "leaders": [],
+   "source": "https://obaacybercorps.org/about"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "InfosecGirls",
+   "website": "https://infosecgirls.in/",
+   "country": "India, global sessions",
+   "hq": "Not published",
+   "chapters": "Hybrid: meetups and virtual sessions",
+   "focus": "Hands-on workshops, mentorship, scholarships",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Open community, no fee listed",
+   "leaders": [
+    [
+     "Vandana Verma Sehgal",
+     "President",
+     "https://www.linkedin.com/in/vandana-verma/"
+    ],
+    [
+     "Shivani Bansal",
+     "Community Manager",
+     "https://www.linkedin.com/in/shivani-bansal-38b936356/"
+    ]
+   ],
+   "source": "https://infosecgirls.in/chapter-leaders/"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "Women in Cyber Security Middle East (WiCSME)",
+   "website": "https://www.womenincybersecurity.me/",
+   "country": "Kuwait, UAE, Saudi Arabia, Egypt and others",
+   "hq": "Not published",
+   "chapters": "Virtual talks, regional network",
+   "focus": "Networking, mentorship, policy",
+   "audience": "Career-changers, mid-level, executives",
+   "membership": "Voluntary group, no fee listed",
+   "leaders": [
+    [
+     "Dr. Reem Faraj AlShammari",
+     "Chairperson and Co-Founder",
+     ""
+    ]
+   ],
+   "source": "https://www.womenincybersecurity.me/"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "CTF for GIRLS",
+   "website": "http://girls.seccon.jp/",
+   "country": "Japan",
+   "hq": "Not published",
+   "chapters": "Hybrid: in-person and online workshops",
+   "focus": "CTF competitions, technical workshops",
+   "audience": "Students, mid-level",
+   "membership": "Register per event",
+   "leaders": [
+    [
+     "中島 春香",
+     "Representative",
+     ""
+    ],
+    [
+     "水野 沙理衣",
+     "Deputy Representative",
+     ""
+    ]
+   ],
+   "source": "http://girls.seccon.jp/members.html"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "HITCON GIRLS",
+   "website": "https://girls.hitcon.org/main/en.html",
+   "country": "Taiwan",
+   "hq": "Not published",
+   "chapters": "Local",
+   "focus": "Workshops, talks, security games",
+   "audience": "Students, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://girls.hitcon.org/main/en.html"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "AiSP Women in Cyber",
+   "website": "https://aisp.sg/ladies_about.html",
+   "country": "Singapore",
+   "hq": "Singapore",
+   "chapters": "Local",
+   "focus": "School talks, mentorship, networking",
+   "audience": "Students, mid-level",
+   "membership": "Run by AiSP, terms on its site",
+   "leaders": [
+    [
+     "Judy Saw",
+     "Women in Cyber Lead",
+     ""
+    ]
+   ],
+   "source": "https://aisp.sg/ladies_leads.html"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "Women in Security Alliance Philippines (WiSAP)",
+   "website": "https://www.linkedin.com/company/wisap-women-in-security-alliance-philippines",
+   "country": "Philippines",
+   "hq": "Not published",
+   "chapters": "Local",
+   "focus": "Leadership, mentorship, advocacy",
+   "audience": "Students, mid-level, executives",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Mel Migriño",
+     "Founder and President",
+     ""
+    ]
+   ],
+   "source": "https://techwatchph.com/2026/09/01/wisap-pushes-stronger-role-for-women-in-ph-cybersecurity-and-digital-transformation/"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "Indonesia Women in Cybersecurity (IWCS)",
+   "website": "https://iwcs.id/about-us/",
+   "country": "Indonesia",
+   "hq": "Jakarta",
+   "chapters": "Not published",
+   "focus": "Mentorship, education, apprenticeships",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://iwcs.id/about-us/"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "CyberSHE Bangladesh",
+   "website": "https://www.cybershebangladesh.tech/about",
+   "country": "Bangladesh",
+   "hq": "Not published",
+   "chapters": "Not published",
+   "focus": "Practical learning, mentorship, career access",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Join online, no fee listed",
+   "leaders": [],
+   "source": "https://www.cybershebangladesh.tech/about"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "Women in Cyber Security Nepal",
+   "website": "https://www.linkedin.com/company/women-in-cyber-security-nepal",
+   "country": "Nepal",
+   "hq": "Kathmandu",
+   "chapters": "Not published",
+   "focus": "Mentorship, workshops, networking",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/women-in-cyber-security-nepal"
+  },
+  {
+   "region": "Asia and the Middle East",
+   "name": "Cyber She",
+   "website": "https://www.linkedin.com/company/cyber-she",
+   "country": "Saudi Arabia",
+   "hq": "Riyadh",
+   "chapters": "Not published",
+   "focus": "Networking, knowledge exchange",
+   "audience": "Mid-level",
+   "membership": "Not published",
+   "leaders": [],
+   "source": "https://www.linkedin.com/company/cyber-she"
+  },
+  {
+   "region": "Oceania",
+   "name": "Australian Women in Security Network (AWSN)",
+   "website": "https://www.awsn.org.au/",
+   "country": "Australia",
+   "hq": "Melbourne, VIC",
+   "chapters": "Hybrid: 7 state and territory chapters, online mentoring",
+   "focus": "Upskilling, mentorship, school programs",
+   "audience": "Students, mid-level, executives",
+   "membership": "Paid from 2027: A$27.50/year students, A$77/year regular, plus A$11 joining fee",
+   "leaders": [
+    [
+     "Jacqui Loustau",
+     "Founder and CEO",
+     ""
+    ],
+    [
+     "Madhuri Nandi",
+     "Board Co-Chair",
+     ""
+    ],
+    [
+     "Melissa Tan",
+     "Board Co-Chair",
+     ""
+    ]
+   ],
+   "source": "https://www.awsn.org.au/Web/web/about-us/our-national-board.aspx"
+  },
+  {
+   "region": "Oceania",
+   "name": "New Zealand Network for Women in Security (NZNWS)",
+   "website": "https://nznws.org/",
+   "country": "New Zealand",
+   "hq": "Not published",
+   "chapters": "Local: 3 cities",
+   "focus": "Networking, mentorship, advocacy",
+   "audience": "Students, career-changers, mid-level",
+   "membership": "Not published",
+   "leaders": [
+    [
+     "Denise Carter-Bennett",
+     "Co-Chair",
+     ""
+    ],
+    [
+     "Andrew Thorburn",
+     "Co-Chair",
+     ""
+    ],
+    [
+     "Natasha Bettridge",
+     "Co-Founder",
+     ""
+    ]
+   ],
+   "source": "https://nznws.org/our-team/"
+  }
+ ],
+ "programs": [
+  {
+   "name": "Women's International Cybersecurity Challenge (WICC)",
+   "website": "https://wicc.ie/",
+   "country": "Global, 2026 event run from Ireland",
+   "focus": "CTF competition",
+   "audience": "Selected women competitors",
+   "access": "Team selection"
+  },
+  {
+   "name": "ITU Women in Cyber Mentorship Programme",
+   "website": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/Women-in-Cyber/Women-in-Cyber-Mentorship-Programme.aspx",
+   "country": "Global",
+   "focus": "Mentorship",
+   "audience": "Early-career and mid-level",
+   "access": "By application"
+  },
+  {
+   "name": "Her CyberTracks (ITU)",
+   "website": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/Skills-Development/Her-CyberTracks.aspx",
+   "country": "Multiple regions",
+   "focus": "Technical, policy and incident response training",
+   "audience": "Mid-level",
+   "access": "By application"
+  },
+  {
+   "name": "Women of FIRST Mentorship",
+   "website": "https://www.first.org/global/wof-mentorship",
+   "country": "Global",
+   "focus": "Mentorship, networking",
+   "audience": "Students to mid-level",
+   "access": "By application"
+  },
+  {
+   "name": "ISACA SheLeadsTech",
+   "website": "https://www.isaca.org/membership/SheLeadsTech",
+   "country": "Global",
+   "focus": "Executive leadership, GRC, networking",
+   "audience": "Mid-level, executives",
+   "access": "Through ISACA and its chapters"
+  },
+  {
+   "name": "ISSA Women in Security Special Interest Group",
+   "website": "https://www.members.issa.org/page/WomenInSecurity",
+   "country": "Global",
+   "focus": "Networking, mentorship",
+   "audience": "Mid-level, executives",
+   "access": "ISSA membership"
+  },
+  {
+   "name": "WiCyS Fellowship Program",
+   "website": "https://www.wicys.org/benefits/fellowship-program/",
+   "country": "Global",
+   "focus": "Leadership, technical training",
+   "audience": "Mid-level",
+   "access": "By application, closed when checked"
+  },
+  {
+   "name": "Cyber4Women",
+   "website": "https://www.cyber-institute.org/cyber4women",
+   "country": "Global",
+   "focus": "Cyber policy and research",
+   "audience": "Policy and research professionals",
+   "access": "Sign up online"
+  },
+  {
+   "name": "AfricTivistes Femmes Cybersécurité",
+   "website": "https://africtivistes.com/fr/initiatives/africtivistes-femmes-cybersecurite",
+   "country": "Pan-African",
+   "focus": "Digital safety training",
+   "audience": "Journalists, human rights defenders",
+   "access": "Selected participants"
+  },
+  {
+   "name": "UK-Gulf Women in Cybersecurity Fellowship",
+   "website": "https://www.plexal.com/our-work/ukgulfwic/",
+   "country": "Gulf region and UK",
+   "focus": "Leadership, networking",
+   "audience": "Mid-level",
+   "access": "By application"
+  },
+  {
+   "name": "CyberShikshaa",
+   "website": "https://www.dsci.in/cyber-shikshaa/",
+   "country": "India",
+   "focus": "Technical bootcamp",
+   "audience": "Engineering graduates, returners",
+   "access": "By application, closed when checked"
+  },
+  {
+   "name": "Cyber Vaahini",
+   "website": "https://www.dsci.in/cyber-vaahini/",
+   "country": "India",
+   "focus": "Four-month technical training",
+   "audience": "Engineering graduates",
+   "access": "By application"
+  },
+  {
+   "name": "Japan Women in Security (J-WISE)",
+   "website": "https://sites.google.com/isc2chapter.jp/jwise/",
+   "country": "Japan",
+   "focus": "Events, professional development",
+   "audience": "Mid-level",
+   "access": "Working group of ISC2 Japan Chapter"
+  },
+  {
+   "name": "SAFER",
+   "website": "https://pkcert.gov.pk/safer.asp",
+   "country": "Pakistan",
+   "focus": "Cyber awareness and digital safety",
+   "audience": "Women of all backgrounds",
+   "access": "Government program"
+  },
+  {
+   "name": "SG Cyber Women",
+   "website": "https://www.csa.gov.sg/our-programmes/talent-and-skills-development/sg-cyber-talent/sg-cyber-women/",
+   "country": "Singapore",
+   "focus": "K-12 outreach, career exploration",
+   "audience": "Students, career-changers",
+   "access": "Government program"
+  },
+  {
+   "name": "Division Zero Women in Cybersecurity (WICS)",
+   "website": "https://www.div0.sg/wics",
+   "country": "Singapore",
+   "focus": "Workshops, meetups",
+   "audience": "Students, mid-level",
+   "access": "Join online"
+  },
+  {
+   "name": "SMART Women in Cyber and AI",
+   "website": "https://smartorg.asia/women-in-cyber-ai",
+   "country": "Singapore, global",
+   "focus": "Leadership, community",
+   "audience": "Mid-level, executives",
+   "access": "Join online"
+  },
+  {
+   "name": "Teckids She's in Hack",
+   "website": "https://teckids.org.br/o-que-fazemos/shes-in-hack",
+   "country": "Brazil",
+   "focus": "Technical training, mentorship",
+   "audience": "Students, ages 14 and up",
+   "access": "By enrollment"
+  }
+ ],
+ "chapters": {
+  "WiCyS": [
+   [
+    "AI",
+    ""
+   ],
+   [
+    "Austin",
+    ""
+   ],
+   [
+    "Australia",
+    "https://www.wicys.org/wicys-australia-affiliate/"
+   ],
+   [
+    "BISO",
+    ""
+   ],
+   [
+    "Balkan",
+    ""
+   ],
+   [
+    "Central Alabama",
+    ""
+   ],
+   [
+    "Chicago",
+    ""
+   ],
+   [
+    "Cloud Security",
+    ""
+   ],
+   [
+    "Colorado",
+    ""
+   ],
+   [
+    "Colors of Inclusion",
+    ""
+   ],
+   [
+    "Critical Infrastructure (CI)",
+    ""
+   ],
+   [
+    "Dallas Fort Worth",
+    ""
+   ],
+   [
+    "Deaf",
+    ""
+   ],
+   [
+    "Delaware Valley",
+    ""
+   ],
+   [
+    "DevSecOps",
+    ""
+   ],
+   [
+    "East Africa",
+    "https://www.wicys.org/wicys-east-africa-affiliate/"
+   ],
+   [
+    "Eastern Canada (Ontario)",
+    "https://sites.google.com/wicys.org/wicysontario"
+   ],
+   [
+    "Education and Training",
+    ""
+   ],
+   [
+    "Florida",
+    ""
+   ],
+   [
+    "France",
+    "https://www.wicys.org/wicys-france-affiliate/"
+   ],
+   [
+    "Georgia",
+    ""
+   ],
+   [
+    "Germany",
+    "https://www.wicys.org/wicys-germany-affiliate/"
+   ],
+   [
+    "Healthcare",
+    ""
+   ],
+   [
+    "Houston",
+    ""
+   ],
+   [
+    "Idaho",
+    ""
+   ],
+   [
+    "India",
+    ""
+   ],
+   [
+    "Indianapolis",
+    ""
+   ],
+   [
+    "Israel",
+    ""
+   ],
+   [
+    "Ivory Coast / Burkina Faso",
+    ""
+   ],
+   [
+    "Jinnah University for Women Student Chapter",
+    "https://cs.juw.edu.pk/pages/chapters/wicys.html"
+   ],
+   [
+    "Kansas City",
+    ""
+   ],
+   [
+    "Latina",
+    "https://www.wicys.org/wicys-latina-affiliate/"
+   ],
+   [
+    "Los Angeles",
+    ""
+   ],
+   [
+    "Massachusetts",
+    ""
+   ],
+   [
+    "Metro NY",
+    ""
+   ],
+   [
+    "Mid-Atlantic",
+    ""
+   ],
+   [
+    "Military",
+    ""
+   ],
+   [
+    "Minnesota",
+    ""
+   ],
+   [
+    "Mississippi",
+    ""
+   ],
+   [
+    "Moms",
+    ""
+   ],
+   [
+    "Montana",
+    ""
+   ],
+   [
+    "NE Ohio",
+    ""
+   ],
+   [
+    "Neurodiversity",
+    ""
+   ],
+   [
+    "Nigeria",
+    "https://www.wicys.org/wicys-nigeria-affiliate/"
+   ],
+   [
+    "North Carolina",
+    ""
+   ],
+   [
+    "Northern Alabama",
+    ""
+   ],
+   [
+    "Northern Indiana",
+    ""
+   ],
+   [
+    "Norway",
+    "https://www.wicys.org/wicys-norway-affiliate/"
+   ],
+   [
+    "Oregon",
+    ""
+   ],
+   [
+    "Pakistan",
+    "https://www.wicys.org/wicys-pakistan-affiliate/"
+   ],
+   [
+    "People With Disabilities and Caretakers",
+    ""
+   ],
+   [
+    "Phoenix AZ",
+    ""
+   ],
+   [
+    "Pittsburgh",
+    ""
+   ],
+   [
+    "Pride LGBT+",
+    ""
+   ],
+   [
+    "Privacy Law and Policy",
+    ""
+   ],
+   [
+    "Sacramento",
+    ""
+   ],
+   [
+    "San Antonio",
+    ""
+   ],
+   [
+    "San Diego",
+    ""
+   ],
+   [
+    "Silicon Valley",
+    ""
+   ],
+   [
+    "South Carolina",
+    ""
+   ],
+   [
+    "South Dakota",
+    ""
+   ],
+   [
+    "Southern Africa",
+    "https://www.wicys.org/wicys-southern-africa-affiliate/"
+   ],
+   [
+    "Sri Lanka",
+    "https://www.wicys.org/wicys-sri-lanka-affiliate/"
+   ],
+   [
+    "St. Louis Metro",
+    ""
+   ],
+   [
+    "Tennessee",
+    ""
+   ],
+   [
+    "UK & Ireland",
+    "https://www.wicys.org/wicys-uk-affiliate/"
+   ],
+   [
+    "Uganda",
+    "https://wicysuganda.com/"
+   ],
+   [
+    "University of Calgary Student Chapter",
+    "https://suuofc.campuslabs.ca/engage/organization/wicys"
+   ],
+   [
+    "Utah",
+    ""
+   ],
+   [
+    "West Africa",
+    "https://www.wicys.org/wicys-west-africa-affiliate/"
+   ],
+   [
+    "Western Canada",
+    ""
+   ],
+   [
+    "Wisconsin",
+    ""
+   ]
+  ],
+  "WoSEC": [
+   [
+    "Bangalore",
+    ""
+   ],
+   [
+    "Barcelona",
+    ""
+   ],
+   [
+    "Dallas",
+    ""
+   ],
+   [
+    "Denver",
+    ""
+   ],
+   [
+    "Halifax",
+    ""
+   ],
+   [
+    "Madrid",
+    ""
+   ],
+   [
+    "Montreal",
+    ""
+   ],
+   [
+    "México",
+    "https://www.wosecmexico.org/"
+   ],
+   [
+    "New England",
+    ""
+   ],
+   [
+    "New Jersey / New York",
+    ""
+   ],
+   [
+    "Ottawa",
+    ""
+   ],
+   [
+    "Palo Alto (Peninsula)",
+    ""
+   ],
+   [
+    "Panamá",
+    ""
+   ],
+   [
+    "Paris",
+    ""
+   ],
+   [
+    "Singapore",
+    ""
+   ],
+   [
+    "Zürich",
+    ""
+   ]
+  ],
+  "Leading Cyber Ladies": [
+   [
+    "Japan",
+    "https://www.lcl-tokyo.org/about"
+   ],
+   [
+    "New York",
+    ""
+   ],
+   [
+    "Tel Aviv",
+    ""
+   ],
+   [
+    "Toronto",
+    ""
+   ]
+  ],
+  "Hacker Women Council": [
+   [
+    "Argentina",
+    ""
+   ],
+   [
+    "Costa Rica",
+    ""
+   ],
+   [
+    "Ecuador",
+    ""
+   ],
+   [
+    "Mexico",
+    ""
+   ],
+   [
+    "Peru",
+    ""
+   ],
+   [
+    "Spain",
+    ""
+   ]
+  ],
+  "Women4Cyber": [
+   [
+    "Albania",
+    "https://www.linkedin.com/company/women4cyber-albania/"
+   ],
+   [
+    "Austria",
+    "http://www.women4cyber.at/"
+   ],
+   [
+    "Belgium",
+    "https://www.linkedin.com/company/women4cyber-belgium/"
+   ],
+   [
+    "Bosnia and Herzegovina",
+    "https://w4c.ba/"
+   ],
+   [
+    "Bulgaria",
+    "https://women4cyber.bg/"
+   ],
+   [
+    "Croatia",
+    "https://w4c.hr/nasa-misija/"
+   ],
+   [
+    "Cyprus",
+    "https://www.w4ccyprus.eu/"
+   ],
+   [
+    "Czechia",
+    "https://www.linkedin.com/company/women4cyber-czechia/"
+   ],
+   [
+    "Denmark",
+    "https://women4cyber.dk/"
+   ],
+   [
+    "Estonia",
+    "https://www.linkedin.com/company/women4cyber-estonia/"
+   ],
+   [
+    "Finland",
+    "https://www.women4cyberfinland.com/"
+   ],
+   [
+    "France",
+    "https://www.women4cyber.fr/"
+   ],
+   [
+    "Germany",
+    "https://www.linkedin.com/company/women4cyber-deutschland/"
+   ],
+   [
+    "Greece",
+    "https://women4cybergreece.com/"
+   ],
+   [
+    "Hungary",
+    "https://www.linkedin.com/company/women4cyber-hungary/"
+   ],
+   [
+    "Ireland",
+    "https://www.linkedin.com/company/women4cyber-ireland/"
+   ],
+   [
+    "Italy",
+    "https://women4cyber.it/"
+   ],
+   [
+    "Kosovo",
+    "https://women4cyberkosovo.org/"
+   ],
+   [
+    "Latvia",
+    "https://w4clatvia.lv/"
+   ],
+   [
+    "Lithuania",
+    "https://www.linkedin.com/company/women4cyberlithuania/"
+   ],
+   [
+    "Luxembourg",
+    "https://www.womencyberforce.lu/"
+   ],
+   [
+    "Montenegro",
+    "https://w4c.me/en/"
+   ],
+   [
+    "Netherlands",
+    "https://www.linkedin.com/company/women4cyber-thenetherlands/"
+   ],
+   [
+    "North Macedonia",
+    "https://women4cyber.mk/"
+   ],
+   [
+    "Poland",
+    "https://www.linkedin.com/company/women4cyber-poland/"
+   ],
+   [
+    "Portugal",
+    "https://www.linkedin.com/company/women4cyberportugal/"
+   ],
+   [
+    "Romania",
+    "https://www.linkedin.com/company/women4cyber-romania/"
+   ],
+   [
+    "Serbia",
+    "https://www.linkedin.com/showcase/women4cyber-serbia-w4c-serbia/"
+   ],
+   [
+    "Slovakia",
+    "https://www.linkedin.com/company/women4cyber-slovakia/"
+   ],
+   [
+    "Slovenia",
+    "https://www.linkedin.com/company/women4cyber-slovenia/"
+   ],
+   [
+    "Spain",
+    "https://www.women4cyberspain.es/"
+   ],
+   [
+    "Sweden",
+    "https://www.linkedin.com/company/women4cyber-sweden/"
+   ],
+   [
+    "Switzerland",
+    "https://women4cyberswitzerland.ch/"
+   ],
+   [
+    "Ukraine",
+    "https://www.women4cyber.org.ua/"
+   ],
+   [
+    "United Kingdom",
+    "https://women4cyber.uk/"
+   ]
+  ]
+ }
+}

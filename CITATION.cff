@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or adapt this directory, please cite it as below."
+title: "Women in Cybersecurity Organizations: Global Directory"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+url: "https://anshug.github.io/women-in-cybersecurity-organizations/"
+repository-code: "https://github.com/anshug/women-in-cybersecurity-organizations"
+license: CC-BY-4.0
+keywords:
+  - women in cybersecurity
+  - women in security
+  - cybersecurity communities
+  - cybersecurity mentorship
