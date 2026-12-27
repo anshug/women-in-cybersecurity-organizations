@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild README.md, index.html and llms.txt from data.json.
+"""Rebuild README.md and index.html from data.json.
 
 Usage: python3 build.py "26 December 2026"   (the date shown as "Updated")
 """
@@ -61,18 +61,4 @@ for f, body, ch, pr in (("README.md", md, c_md, p_md), ("index.html", ht, c_ht, 
         s = s.replace("{{" + k + "}}", v)
     open(f, "w", encoding="utf-8").write(s)
 
-out = f"""# Women in Cybersecurity Organizations: Global Directory
-
-> {len(orgs)} women in cybersecurity organizations on every inhabited continent, with location, chapters, primary focus, target audience, membership cost and leaders. Curated by Anshu Gupta. Updated {UPDATED}. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
-
-## Files
-
-- [Web page]({SITE})
-- [Source on GitHub](https://github.com/anshug/women-in-cybersecurity-organizations)
-"""
-for g in REGIONS:
-    out += f"\n## {g}\n\n" + "\n".join(f'- [{r["name"]}]({r["website"]}): {"; ".join(where(r))}. Focus: {r["focus"]}. For: {r["audience"]}. Membership: {r["membership"]}.' for r in orgs if r["region"] == g) + "\n"
-out += "\n## Programs and competitions\n\n" + "\n".join(f'- [{p["name"]}]({p["website"]}): {p["country"]}. Focus: {p["focus"]}. For: {p["audience"]}.' for p in progs) + "\n"
-out += "\n## Related\n\n- [Global Cybersecurity Conferences](https://anshug.github.io/global-cybersecurity-conferences/)\n- [Tejas Cyber Network](https://www.tejascybernetwork.com/)\n- [Anshu Gupta](https://www.anshugupta.com/)\n- [Fixin Security](https://www.fixinsecurity.com/)\n"
-open("llms.txt", "w", encoding="utf-8").write(out)
 print(len(orgs), "organizations,", len(progs), "programs,", sum(map(len, chaps.values())), "chapters")

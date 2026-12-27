@@ -189,7 +189,7 @@ Argentina | Costa Rica | Ecuador | Mexico | Peru | Spain
 
 ## Add or Correct an Organization
 
-[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README, web page and llms.txt.
+[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README and web page.
 
 ## Things to Know
 
