@@ -1382,6 +1382,38 @@
    "access": "Join online"
   },
   {
+   "name": "WiCyS Security Training Scholarship",
+   "website": "https://www.wicys.org/benefits/security-training-scholarship/",
+   "country": "Global",
+   "focus": "Technical training and SANS certifications",
+   "audience": "Career-changers, students",
+   "access": "WiCyS members, by application, closed when checked"
+  },
+  {
+   "name": "IAPP Women's Leadership Network",
+   "website": "https://iapp.org/connect/communities/sections/women-leading-privacy/",
+   "country": "Global",
+   "focus": "Privacy, AI governance and cybersecurity law, networking",
+   "audience": "Mid-level, executives",
+   "access": "IAPP membership"
+  },
+  {
+   "name": "CyberWizards",
+   "website": "https://witsec.hu/cyberwizards-2026/",
+   "country": "EU member states, held in Estonia",
+   "focus": "K-12 outreach, summer camp",
+   "audience": "Girls aged 13 to 16",
+   "access": "Free, by application through national teams"
+  },
+  {
+   "name": "Girl Scouts Cybersecurity Badges",
+   "website": "https://www.girlscouts.org/includes/ceros/cyber-security/index.html",
+   "country": "USA",
+   "focus": "K-12 outreach",
+   "audience": "Girls in grades K to 12",
+   "access": "Girl Scouts membership"
+  },
+  {
    "name": "Teckids She's in Hack",
    "website": "https://teckids.org.br/o-que-fazemos/shes-in-hack",
    "country": "Brazil",
@@ -1394,59 +1426,51 @@
   "WiCyS": [
    [
     "AI",
-    ""
+    "https://www.wicys.org/wicys-ai-affiliate/"
    ],
    [
     "Austin",
-    ""
+    "https://www.wicys.org/wicys-austin-affiliate/"
    ],
    [
     "Australia",
     "https://www.wicys.org/wicys-australia-affiliate/"
    ],
    [
-    "BISO",
-    ""
+    "Azerbaijan",
+    "https://www.wicys.org/wicys-azerbaijan-affiliate/"
    ],
    [
-    "Balkan",
-    ""
+    "BISO",
+    "https://www.wicys.org/wicys-biso-affiliate/"
+   ],
+   [
+    "Career Changers",
+    "https://www.wicys.org/wicys-career-changers-affiliate/"
    ],
    [
     "Central Alabama",
-    ""
+    "https://www.wicys.org/wicys-central-alabama-affiliate/"
+   ],
+   [
+    "Central Ohio",
+    "https://www.wicys.org/wicys-central-ohio-affiliate/"
    ],
    [
     "Chicago",
-    ""
-   ],
-   [
-    "Cloud Security",
-    ""
+    "https://www.wicys.org/wicys-chicago-affiliate/"
    ],
    [
     "Colorado",
-    ""
-   ],
-   [
-    "Colors of Inclusion",
-    ""
-   ],
-   [
-    "Critical Infrastructure (CI)",
-    ""
+    "https://www.wicys.org/wicys-colorado-affiliate/"
    ],
    [
     "Dallas Fort Worth",
-    ""
-   ],
-   [
-    "Deaf",
-    ""
+    "https://www.wicys.org/wicys-dallas-fort-worth-affiliate/"
    ],
    [
     "Delaware Valley",
-    ""
+    "https://www.wicys.org/wicys-delaware-valley-affiliate/"
    ],
    [
     "DevSecOps",
@@ -1457,24 +1481,20 @@
     "https://www.wicys.org/wicys-east-africa-affiliate/"
    ],
    [
-    "Eastern Canada (Ontario)",
-    "https://sites.google.com/wicys.org/wicysontario"
+    "Eastern Canada",
+    "https://www.wicys.org/wicys-eastern-canada-affiliate/"
    ],
    [
     "Education and Training",
-    ""
+    "https://www.wicys.org/wicys-educationandtraining/"
+   ],
+   [
+    "Faculty",
+    "https://www.wicys.org/wicys-faculty-affiliate/"
    ],
    [
     "Florida",
-    ""
-   ],
-   [
-    "France",
-    "https://www.wicys.org/wicys-france-affiliate/"
-   ],
-   [
-    "Georgia",
-    ""
+    "https://www.wicys.org/wicys-florida-affiliate/"
    ],
    [
     "Germany",
@@ -1482,39 +1502,31 @@
    ],
    [
     "Healthcare",
-    ""
+    "https://www.wicys.org/wicys-healthcare/"
    ],
    [
     "Houston",
-    ""
-   ],
-   [
-    "Idaho",
-    ""
+    "https://www.wicys.org/wicys-houston-affiliate/"
    ],
    [
     "India",
-    ""
+    "https://www.wicys.org/wicys-india-affiliate/"
    ],
    [
     "Indianapolis",
-    ""
+    "https://www.wicys.org/wicys-indianapolis-affiliate/"
    ],
    [
-    "Israel",
-    ""
-   ],
-   [
-    "Ivory Coast / Burkina Faso",
-    ""
-   ],
-   [
-    "Jinnah University for Women Student Chapter",
-    "https://cs.juw.edu.pk/pages/chapters/wicys.html"
+    "Ivory Coast and Burkina Faso",
+    "https://www.wicys.org/wicys-ivory-coast-affiliate/"
    ],
    [
     "Kansas City",
-    ""
+    "https://www.wicys.org/wicys-kansas-city-affiliate/"
+   ],
+   [
+    "Kazakhstan",
+    "https://www.wicys.org/wicys-kazakhstan-affiliate/"
    ],
    [
     "Latina",
@@ -1522,47 +1534,31 @@
    ],
    [
     "Los Angeles",
-    ""
+    "https://www.wicys.org/wicys-los-angeles/"
    ],
    [
-    "Massachusetts",
-    ""
-   ],
-   [
-    "Metro NY",
-    ""
+    "Michigan",
+    "https://www.wicys.org/wicys-michigan-affiliate/"
    ],
    [
     "Mid-Atlantic",
-    ""
+    "https://www.wicys.org/wicys-mid-atlantic-affiliate/"
    ],
    [
     "Military",
-    ""
+    "https://www.wicys.org/wicys-military-affiliate/"
    ],
    [
     "Minnesota",
-    ""
+    "https://www.wicys.org/wicys-minnesota-affiliate/"
    ],
    [
-    "Mississippi",
-    ""
+    "MITRE",
+    "https://www.wicys.org/wicys-mitre-affiliate/"
    ],
    [
     "Moms",
-    ""
-   ],
-   [
-    "Montana",
-    ""
-   ],
-   [
-    "NE Ohio",
-    ""
-   ],
-   [
-    "Neurodiversity",
-    ""
+    "https://www.wicys.org/wicys-moms-affiliate/"
    ],
    [
     "Nigeria",
@@ -1570,19 +1566,23 @@
    ],
    [
     "North Carolina",
-    ""
+    "https://www.wicys.org/wicys-north-carolina-affiliate/"
    ],
    [
-    "Northern Alabama",
-    ""
+    "Northeast Ohio",
+    "https://www.wicys.org/wicys-northeast-ohio-affiliate/"
    ],
    [
     "Northern Indiana",
-    ""
+    "https://www.wicys.org/wicys-northern-indiana/"
    ],
    [
     "Norway",
     "https://www.wicys.org/wicys-norway-affiliate/"
+   ],
+   [
+    "NY Metro",
+    "https://www.wicys.org/wicys-ny-metro-affiliate/"
    ],
    [
     "Oregon",
@@ -1593,80 +1593,72 @@
     "https://www.wicys.org/wicys-pakistan-affiliate/"
    ],
    [
-    "People With Disabilities and Caretakers",
-    ""
+    "People with Disabilities and Caregivers",
+    "https://www.wicys.org/wicys-pwdandc-affiliate/"
    ],
    [
-    "Phoenix AZ",
-    ""
+    "Phoenix",
+    "https://www.wicys.org/wicys-phoenix-az/"
    ],
    [
     "Pittsburgh",
+    "https://www.wicys.org/wicys-pittsburgh-affiliate/"
+   ],
+   [
+    "Pride LGBTQ+",
     ""
    ],
    [
-    "Pride LGBT+",
-    ""
-   ],
-   [
-    "Privacy Law and Policy",
-    ""
+    "Rhode Island",
+    "https://www.wicys.org/wicys-rhode-island-affiliate/"
    ],
    [
     "Sacramento",
-    ""
+    "https://www.wicys.org/wicys-sacramento/"
    ],
    [
     "San Antonio",
-    ""
+    "https://www.wicys.org/wicys-san-antonio-affiliate/"
    ],
    [
     "San Diego",
-    ""
+    "https://www.wicys.org/wicys-san-diego/"
+   ],
+   [
+    "Sierra Leone",
+    "https://www.wicys.org/wicys-sierra-leone-affiliate/"
    ],
    [
     "Silicon Valley",
-    ""
+    "https://www.wicys.org/wicys-silicon-valley/"
    ],
    [
     "South Carolina",
-    ""
-   ],
-   [
-    "South Dakota",
-    ""
-   ],
-   [
-    "Southern Africa",
-    "https://www.wicys.org/wicys-southern-africa-affiliate/"
+    "https://www.wicys.org/wicys-south-carolina-affiliate/"
    ],
    [
     "Sri Lanka",
     "https://www.wicys.org/wicys-sri-lanka-affiliate/"
    ],
    [
-    "St. Louis Metro",
-    ""
+    "St. Louis Metropolitan",
+    "https://www.wicys.org/wicys-st-louis-metropolitan-affiliate/"
    ],
    [
-    "Tennessee",
-    ""
-   ],
-   [
-    "UK & Ireland",
-    "https://www.wicys.org/wicys-uk-affiliate/"
+    "Threat Ops",
+    "https://www.wicys.org/wicys-threat-ops-affiliate/"
    ],
    [
     "Uganda",
-    "https://wicysuganda.com/"
+    "https://www.wicys.org/wicys-uganda-affiliate/"
    ],
    [
-    "University of Calgary Student Chapter",
-    "https://suuofc.campuslabs.ca/engage/organization/wicys"
+    "UK and Ireland",
+    "https://www.wicys.org/wicys-uk-affiliate/"
    ],
    [
     "Utah",
-    ""
+    "https://www.wicys.org/wicys-utah-affiliate/"
    ],
    [
     "West Africa",
@@ -1674,11 +1666,15 @@
    ],
    [
     "Western Canada",
-    ""
+    "https://www.wicys.org/wicys-western-canada-affiliate/"
+   ],
+   [
+    "Western Washington",
+    "https://www.wicys.org/wicys-western-washington/"
    ],
    [
     "Wisconsin",
-    ""
+    "https://www.wicys.org/wicys-wisconsin-affiliate/"
    ]
   ],
   "WoSEC": [

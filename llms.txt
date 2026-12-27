@@ -110,6 +110,10 @@
 - [SG Cyber Women](https://www.csa.gov.sg/our-programmes/talent-and-skills-development/sg-cyber-talent/sg-cyber-women/): Singapore. Focus: K-12 outreach, career exploration. For: Students, career-changers.
 - [Division Zero Women in Cybersecurity (WICS)](https://www.div0.sg/wics): Singapore. Focus: Workshops, meetups. For: Students, mid-level.
 - [SMART Women in Cyber and AI](https://smartorg.asia/women-in-cyber-ai): Singapore, global. Focus: Leadership, community. For: Mid-level, executives.
+- [WiCyS Security Training Scholarship](https://www.wicys.org/benefits/security-training-scholarship/): Global. Focus: Technical training and SANS certifications. For: Career-changers, students.
+- [IAPP Women's Leadership Network](https://iapp.org/connect/communities/sections/women-leading-privacy/): Global. Focus: Privacy, AI governance and cybersecurity law, networking. For: Mid-level, executives.
+- [CyberWizards](https://witsec.hu/cyberwizards-2026/): EU member states, held in Estonia. Focus: K-12 outreach, summer camp. For: Girls aged 13 to 16.
+- [Girl Scouts Cybersecurity Badges](https://www.girlscouts.org/includes/ceros/cyber-security/index.html): USA. Focus: K-12 outreach. For: Girls in grades K to 12.
 - [Teckids She's in Hack](https://teckids.org.br/o-que-fazemos/shes-in-hack): Brazil. Focus: Technical training, mentorship. For: Students, ages 14 and up.
 
 ## Related

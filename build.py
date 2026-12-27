@@ -34,7 +34,7 @@ for g in REGIONS:
     md += "\n"
     ht += "</tbody></table></div></section>\n"
 CH = [("Women4Cyber", "Women4Cyber National Chapters", "https://women4cyber.eu/chapters/", "links go to the chapter's website, or its LinkedIn page if it has no website"),
-      ("WiCyS", "WiCyS Affiliates", "https://www.wicys.org/initiatives/affiliate-and-industry/", "from the WiCyS affiliate list, August 2025"),
+      ("WiCyS", "WiCyS Affiliates", "https://www.wicys.org/initiatives/affiliate-and-industry/", "from the WiCyS website, December 2026"),
       ("WoSEC", "WoSEC City Chapters", "https://www.womenofsecurity.com/", "from the WoSEC website"),
       ("Hacker Women Council", "Hacker Women Council Chapters", "https://hackerwomen.org/", "from its website"),
       ("Leading Cyber Ladies", "Leading Cyber Ladies Chapters", "https://www.leadingcyberladies.com/", "some may be less active")]
