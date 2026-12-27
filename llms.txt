@@ -1,11 +1,10 @@
 # Women in Cybersecurity Organizations: Global Directory
 
-> 62 women in cybersecurity organizations on every inhabited continent, with location, chapters, primary focus, target audience, membership cost and leaders. Curated by Anshu Gupta. Updated 26 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+> 61 women in cybersecurity organizations on every inhabited continent, with location, chapters, primary focus, target audience, membership cost and leaders. Curated by Anshu Gupta. Updated 26 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
 
 ## Files
 
 - [Web page](https://anshug.github.io/women-in-cybersecurity-organizations/)
-- [Spreadsheet (.csv)](https://anshug.github.io/women-in-cybersecurity-organizations/organizations.csv)
 - [Source on GitHub](https://github.com/anshug/women-in-cybersecurity-organizations)
 
 ## Global Networks
@@ -37,7 +36,7 @@
 
 ## Latin America
 
-- [WOMCY, LATAM Women in Cybersecurity](https://womcy.org/about-us/): Brazil, Mexico, Colombia, Chile and others; HQ not published; Local country teams. Focus: K-12 and university outreach, upskilling. For: Students, career-changers, mid-level. Membership: Annual donation, from US$1 for students.
+- [WOMCY, LATAM Women in Cybersecurity](https://www.linkedin.com/company/womcy/): Brazil, Mexico, Colombia, Chile and others; HQ not published; Local country teams. Focus: K-12 and university outreach, upskilling. For: Students, career-changers, mid-level. Membership: Annual donation, from US$1 for students.
 - [Hacker Women Council](https://hackerwomen.org/): Mexico, Costa Rica, Peru, Ecuador, Argentina, Spain; HQ not published; Local: chapters in 6 countries. Focus: Ethical hacking training, leadership, mentorship. For: Students, career-changers, mid-level. Membership: Free, certification scholarships.
 - [CySecbyWomen, LATAM CyberSecurity by Women](https://www.linkedin.com/company/cysecbywomen): Peru, Latin America; HQ: Lima; Chapters: not published. Focus: Community, technical knowledge sharing. For: Students, mid-level. Membership: Not published.
 - [Cybersecurity Girls BR (CSG)](https://cybersecuritygirlsbr.com/sobre/): Brazil; HQ not published; Chapters: not published. Focus: Mentorship, upskilling, events. For: Students, career-changers, mid-level. Membership: Mentorship by application.
@@ -62,10 +61,9 @@
 
 ## Africa
 
-- [CyberSafe Foundation (CyberGirls Fellowship)](https://www.linkedin.com/company/cybersafefoundation/): Nigeria, Africa-wide; HQ: Lagos; Chapters: not published. Focus: Year-long technical training, mentorship, job placement. For: Career-changers and students, women aged 18 to 28. Membership: Free, application-based fellowship.
+- [CyberSafe Foundation (CyberGirls Fellowship)](https://www.linkedin.com/company/cybersafefoundation/): Nigeria, Africa-wide; HQ: Lagos; Chapters: not published. Focus: Year-long technical training, mentorship, job placement. For: Career-changers and students, women aged 18 to 28. Membership: Free fellowship by application, closed when checked.
 - [SheSec Africa](https://shesec.africa/): Nigeria, Africa-wide; HQ: Lafia, Nasarawa State; Chapters: not published. Focus: Digital forensics, GRC and security training. For: Students, career-changers. Membership: Free, application-based scholarship.
 - [She Secures](https://shesecures.org/): Africa-wide; HQ not published; Hybrid: online and offline. Focus: Networking, mentorship, hackathons. For: Students, mid-level. Membership: Not published.
-- [SheHacks KE](https://www.linkedin.com/company/shehacks-ke): Kenya; HQ: Nairobi; Local, with campus outreach. Focus: Technical bootcamps, HackFest conference. For: Students, career-changers, mid-level. Membership: Not published.
 - [WiCyS Uganda](https://wicysuganda.com/): Uganda; HQ: Kampala; Local. Focus: Mentorship, upskilling, university outreach. For: Students, mid-level. Membership: Free.
 - [WiCyS West Africa](https://www.facebook.com/WiCySWA): Ghana, West Africa-wide; HQ: Ghana; Local. Focus: Workshops, digital inclusion. For: Students, mid-level. Membership: Not published.
 - [Africa Women in Security (AWiS)](https://awis.live/about): Nigeria, Kenya, Ghana, South Africa, UK; HQ: Founded in Lagos; Chapters: not published. Focus: Technical bootcamps, mentorship, hackathons. For: Career-changers, students. Membership: Free, bootcamps by application.

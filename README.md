@@ -4,9 +4,9 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/women-in-cybersecurity-organizations)](https://github.com/anshug/women-in-cybersecurity-organizations/stargazers)
 
-**62 women in cybersecurity organizations across every inhabited continent, with where they are, who they serve, what they focus on, what membership costs and who leads them.**
+**61 women in cybersecurity organizations across every inhabited continent, with where they are, who they serve, what they focus on, what membership costs and who leads them.**
 
-**[Web page](https://anshug.github.io/women-in-cybersecurity-organizations/)** | [Spreadsheet (.csv)](organizations.csv) | [Directory](#directory) | [Programs](#programs-and-competitions) | [Local chapters](#local-chapters) | [Add an organization](#add-or-correct-an-organization)
+**[Web page](https://anshug.github.io/women-in-cybersecurity-organizations/)** | [Directory](#directory) | [Programs](#programs-and-competitions) | [Local chapters](#local-chapters) | [Add an organization](#add-or-correct-an-organization)
 
 If the directory helps you, please star the repo. It helps other women in security find it.
 
@@ -55,7 +55,7 @@ Updated 26 December 2026.
 
 | Organization | Region and chapters | Primary focus | Target audience | Membership | Leaders |
 |---|---|---|---|---|---|
-| [**WOMCY, LATAM Women in Cybersecurity**](https://womcy.org/about-us/) | Brazil, Mexico, Colombia, Chile and others<br>HQ not published<br>Local country teams | K-12 and university outreach, upskilling | Students, career-changers, mid-level | Annual donation, from US$1 for students | [Leticia Gammill](https://www.linkedin.com/in/letigammill/), President and Founder<br>[Lizbeth Plaza](https://www.linkedin.com/in/lizbethplaza/), Vice President<br>[Ana Cerqueira](https://www.linkedin.com/in/ana-cerqueira-b108b713/), Leader, Brazil<br>[Aimed Pimentel](https://www.linkedin.com/in/aimed-pimentel-9662b9191/), Leader, Hispanic LATAM |
+| [**WOMCY, LATAM Women in Cybersecurity**](https://www.linkedin.com/company/womcy/) | Brazil, Mexico, Colombia, Chile and others<br>HQ not published<br>Local country teams | K-12 and university outreach, upskilling | Students, career-changers, mid-level | Annual donation, from US$1 for students | [Leticia Gammill](https://www.linkedin.com/in/letigammill/), President and Founder<br>[Lizbeth Plaza](https://www.linkedin.com/in/lizbethplaza/), Vice President<br>[Ana Cerqueira](https://www.linkedin.com/in/ana-cerqueira-b108b713/), Leader, Brazil<br>[Aimed Pimentel](https://www.linkedin.com/in/aimed-pimentel-9662b9191/), Leader, Hispanic LATAM |
 | [**Hacker Women Council**](https://hackerwomen.org/) | Mexico, Costa Rica, Peru, Ecuador, Argentina, Spain<br>HQ not published<br>Local: chapters in 6 countries | Ethical hacking training, leadership, mentorship | Students, career-changers, mid-level | Free, certification scholarships | Not published |
 | [**CySecbyWomen, LATAM CyberSecurity by Women**](https://www.linkedin.com/company/cysecbywomen) | Peru, Latin America<br>HQ: Lima<br>Chapters: not published | Community, technical knowledge sharing | Students, mid-level | Not published | Alisson Lara, Founder |
 | [**Cybersecurity Girls BR (CSG)**](https://cybersecuritygirlsbr.com/sobre/) | Brazil<br>HQ not published<br>Chapters: not published | Mentorship, upskilling, events | Students, career-changers, mid-level | Mentorship by application | Not published |
@@ -84,10 +84,9 @@ Updated 26 December 2026.
 
 | Organization | Region and chapters | Primary focus | Target audience | Membership | Leaders |
 |---|---|---|---|---|---|
-| [**CyberSafe Foundation (CyberGirls Fellowship)**](https://www.linkedin.com/company/cybersafefoundation/) | Nigeria, Africa-wide<br>HQ: Lagos<br>Chapters: not published | Year-long technical training, mentorship, job placement | Career-changers and students, women aged 18 to 28 | Free, application-based fellowship | [Confidence Staveley](https://www.linkedin.com/in/confidencestaveley/), Founder and Executive Director |
+| [**CyberSafe Foundation (CyberGirls Fellowship)**](https://www.linkedin.com/company/cybersafefoundation/) | Nigeria, Africa-wide<br>HQ: Lagos<br>Chapters: not published | Year-long technical training, mentorship, job placement | Career-changers and students, women aged 18 to 28 | Free fellowship by application, closed when checked | [Confidence Staveley](https://www.linkedin.com/in/confidencestaveley/), Founder and Executive Director |
 | [**SheSec Africa**](https://shesec.africa/) | Nigeria, Africa-wide<br>HQ: Lafia, Nasarawa State<br>Chapters: not published | Digital forensics, GRC and security training | Students, career-changers | Free, application-based scholarship | Not published |
 | [**She Secures**](https://shesecures.org/) | Africa-wide<br>HQ not published<br>Hybrid: online and offline | Networking, mentorship, hackathons | Students, mid-level | Not published | Not published |
-| [**SheHacks KE**](https://www.linkedin.com/company/shehacks-ke) | Kenya<br>HQ: Nairobi<br>Local, with campus outreach | Technical bootcamps, HackFest conference | Students, career-changers, mid-level | Not published | Laura Tich, Co-Founder<br>Evelyn Kilel, Co-Founder |
 | [**WiCyS Uganda**](https://wicysuganda.com/) | Uganda<br>HQ: Kampala<br>Local | Mentorship, upskilling, university outreach | Students, mid-level | Free | [Diana Agaba Tukundane](https://www.linkedin.com/in/diana-agaba-tukundane), President<br>[Pauline Kire](https://www.linkedin.com/in/pauline-kire-734317149), Vice President<br>[Elizabeth Busingye](https://www.linkedin.com/in/elizabeth-busingye-9b454249/), Secretary<br>[Emily May Mara](https://www.linkedin.com/in/emily-may-mara-09147147), Treasurer |
 | [**WiCyS West Africa**](https://www.facebook.com/WiCySWA) | Ghana, West Africa-wide<br>HQ: Ghana<br>Local | Workshops, digital inclusion | Students, mid-level | Not published | Not published |
 | [**Africa Women in Security (AWiS)**](https://awis.live/about) | Nigeria, Kenya, Ghana, South Africa, UK<br>HQ: Founded in Lagos<br>Chapters: not published | Technical bootcamps, mentorship, hackathons | Career-changers, students | Free, bootcamps by application | Louis Adebajo, Founder<br>Kemi Akerele, Programmes Lead, Africa |
@@ -190,12 +189,12 @@ Argentina | Costa Rica | Ecuador | Mexico | Peru | Spain
 
 ## Add or Correct an Organization
 
-[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README, web page, CSV files and llms.txt.
+[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README, web page and llms.txt.
 
 ## Things to Know
 
 - Leaders, fees and chapters change. Confirm on the organization's site before you join or pay.
-- Focus and audience are summarized from each organization's own description. The CSV has the source page for each entry.
+- Focus and audience are summarized from each organization's own description. `data.json` has the source page for each entry.
 - No organization dedicated to women in cybersecurity was found in Antarctica.
 - A listing is not an endorsement.
 

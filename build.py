@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuild README.md, index.html, the CSV files and llms.txt from data.json.
+"""Rebuild README.md, index.html and llms.txt from data.json.
 
 Usage: python3 build.py "26 December 2026"   (the date shown as "Updated")
 """
-import csv, html, json, sys
+import html, json, sys
 from datetime import date
 
 UPDATED = sys.argv[1] if len(sys.argv) > 1 else date.today().strftime("%d %B %Y").lstrip("0")
@@ -51,8 +51,7 @@ ld = {"@context": "https://schema.org", "@graph": [
      "description": f"{len(orgs)} women in cybersecurity organizations around the world, with location, chapters, focus, audience, membership and leaders.",
      "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
      "creator": {"@type": "Person", "name": "Anshu Gupta", "url": "https://www.linkedin.com/in/fromanshu/"},
-     "sameAs": "https://github.com/anshug/women-in-cybersecurity-organizations",
-     "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "organizations.csv"}]},
+     "sameAs": "https://github.com/anshug/women-in-cybersecurity-organizations"},
     {"@type": "ItemList", "numberOfItems": len(orgs), "itemListElement": [
         {"@type": "ListItem", "position": i, "item": {"@type": "Organization", "name": r["name"], "url": r["website"]}} for i, r in enumerate(orgs, 1)]}]}
 
@@ -62,13 +61,6 @@ for f, body, ch, pr in (("README.md", md, c_md, p_md), ("index.html", ht, c_ht, 
         s = s.replace("{{" + k + "}}", v)
     open(f, "w", encoding="utf-8").write(s)
 
-with open("organizations.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.writer(f)
-    w.writerow(["group", "organization", "website", "region_country", "headquarters", "chapters", "primary_focus", "target_audience", "membership", "leaders", "source"])
-    for r in orgs:
-        w.writerow([r["region"], r["name"], r["website"], r["country"], r["hq"], r["chapters"], r["focus"], r["audience"], r["membership"],
-                    "; ".join(f"{n} ({t})" + (f" {u}" if u else "") for n, t, u in r["leaders"]), r["source"]])
-
 out = f"""# Women in Cybersecurity Organizations: Global Directory
 
 > {len(orgs)} women in cybersecurity organizations on every inhabited continent, with location, chapters, primary focus, target audience, membership cost and leaders. Curated by Anshu Gupta. Updated {UPDATED}. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
@@ -76,7 +68,6 @@ out = f"""# Women in Cybersecurity Organizations: Global Directory
 ## Files
 
 - [Web page]({SITE})
-- [Spreadsheet (.csv)]({SITE}organizations.csv)
 - [Source on GitHub](https://github.com/anshug/women-in-cybersecurity-organizations)
 """
 for g in REGIONS:
@@ -84,8 +75,4 @@ for g in REGIONS:
 out += "\n## Programs and competitions\n\n" + "\n".join(f'- [{p["name"]}]({p["website"]}): {p["country"]}. Focus: {p["focus"]}. For: {p["audience"]}.' for p in progs) + "\n"
 out += "\n## Related\n\n- [Global Cybersecurity Conferences](https://anshug.github.io/global-cybersecurity-conferences/)\n- [Tejas Cyber Network](https://www.tejascybernetwork.com/)\n- [Anshu Gupta](https://www.anshugupta.com/)\n- [Fixin Security](https://www.fixinsecurity.com/)\n"
 open("llms.txt", "w", encoding="utf-8").write(out)
-with open("programs.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.writer(f); w.writerow(["program", "website", "region", "primary_focus", "target_audience", "how_to_join"]); w.writerows(p.values() for p in progs)
-with open("chapters.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.writer(f); w.writerow(["network", "chapter", "website"]); w.writerows([k, n, u] for k, v in chaps.items() for n, u in v)
 print(len(orgs), "organizations,", len(progs), "programs,", sum(map(len, chaps.values())), "chapters")

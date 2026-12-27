@@ -6,7 +6,7 @@
 
 **{{COUNT}} women in cybersecurity organizations across every inhabited continent, with where they are, who they serve, what they focus on, what membership costs and who leads them.**
 
-**[Web page](https://anshug.github.io/women-in-cybersecurity-organizations/)** | [Spreadsheet (.csv)](organizations.csv) | [Directory](#directory) | [Programs](#programs-and-competitions) | [Local chapters](#local-chapters) | [Add an organization](#add-or-correct-an-organization)
+**[Web page](https://anshug.github.io/women-in-cybersecurity-organizations/)** | [Directory](#directory) | [Programs](#programs-and-competitions) | [Local chapters](#local-chapters) | [Add an organization](#add-or-correct-an-organization)
 
 If the directory helps you, please star the repo. It helps other women in security find it.
 
@@ -34,12 +34,12 @@ Updated {{UPDATED}}.
 
 ## Add or Correct an Organization
 
-[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README, web page, CSV files and llms.txt.
+[Open an issue](https://github.com/anshug/women-in-cybersecurity-organizations/issues) with the name, website and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README, web page and llms.txt.
 
 ## Things to Know
 
 - Leaders, fees and chapters change. Confirm on the organization's site before you join or pay.
-- Focus and audience are summarized from each organization's own description. The CSV has the source page for each entry.
+- Focus and audience are summarized from each organization's own description. `data.json` has the source page for each entry.
 - No organization dedicated to women in cybersecurity was found in Antarctica.
 - A listing is not an endorsement.
 

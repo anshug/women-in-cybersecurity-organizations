@@ -477,7 +477,7 @@
   {
    "region": "Latin America",
    "name": "WOMCY, LATAM Women in Cybersecurity",
-   "website": "https://womcy.org/about-us/",
+   "website": "https://www.linkedin.com/company/womcy/",
    "country": "Brazil, Mexico, Colombia, Chile and others",
    "hq": "Not published",
    "chapters": "Local country teams",
@@ -506,7 +506,7 @@
      "https://www.linkedin.com/in/aimed-pimentel-9662b9191/"
     ]
    ],
-   "source": "https://womcy.org/about-us/"
+   "source": "https://www.linkedin.com/company/womcy/"
   },
   {
    "region": "Latin America",
@@ -845,7 +845,7 @@
    "chapters": "Not published",
    "focus": "Year-long technical training, mentorship, job placement",
    "audience": "Career-changers and students, women aged 18 to 28",
-   "membership": "Free, application-based fellowship",
+   "membership": "Free fellowship by application, closed when checked",
    "leaders": [
     [
      "Confidence Staveley",
@@ -880,30 +880,6 @@
    "membership": "Not published",
    "leaders": [],
    "source": "https://shesecures.org/about-us/"
-  },
-  {
-   "region": "Africa",
-   "name": "SheHacks KE",
-   "website": "https://www.linkedin.com/company/shehacks-ke",
-   "country": "Kenya",
-   "hq": "Nairobi",
-   "chapters": "Local, with campus outreach",
-   "focus": "Technical bootcamps, HackFest conference",
-   "audience": "Students, career-changers, mid-level",
-   "membership": "Not published",
-   "leaders": [
-    [
-     "Laura Tich",
-     "Co-Founder",
-     ""
-    ],
-    [
-     "Evelyn Kilel",
-     "Co-Founder",
-     ""
-    ]
-   ],
-   "source": "https://www.linkedin.com/company/shehacks-ke"
   },
   {
    "region": "Africa",
